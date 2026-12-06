@@ -1,0 +1,21 @@
+# Generated reports may contain sensitive financials — git-ignored by default (PLAN.md §8).
+# To keep an auditable history instead, remove the next two lines.
+reports/**
+!reports/.gitkeep
+
+# Secrets / local overrides — auth lives in the MCP layer, never in the repo
+.env
+.env.*
+*.key
+*.pem
+.claude/settings.local.json
+
+# Python (glue/)
+glue/.venv/
+**/__pycache__/
+*.pyc
+
+# OS cruft
+.DS_Store
+Thumbs.db
+desktop.ini
